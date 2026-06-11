@@ -1077,3 +1077,18 @@ D:\Gustavo-3DS\PAM II\RpgEtec\obj\Debug\net10.0-windows10.0.19041.0\win-x64\pri.
 D:\Gustavo-3DS\PAM II\RpgEtec\obj\Debug\net10.0-windows10.0.19041.0\win-x64\qualifiers.txt
 D:\Gustavo-3DS\PAM II\RpgEtec\obj\Debug\net10.0-windows10.0.19041.0\win-x64\qualifiers.txt.intermediate
 D:\Gustavo-3DS\PAM II\RpgEtec\obj\Debug\net10.0-windows10.0.19041.0\win-x64\MultipleQualifiersPerDimensionFound.txt
+E:\RpgEtec\obj\Debug\net10.0-windows10.0.19041.0\win-x64\AppRpgEtec.csproj.AssemblyReference.cache
+E:\RpgEtec\obj\Debug\net10.0-windows10.0.19041.0\win-x64\mauiimage.inputs
+E:\RpgEtec\obj\Debug\net10.0-windows10.0.19041.0\win-x64\mauifont.inputs
+E:\RpgEtec\obj\Debug\net10.0-windows10.0.19041.0\win-x64\mauisplash.inputs
+E:\RpgEtec\obj\Debug\net10.0-windows10.0.19041.0\win-x64\mauimanifest.stamp
+E:\RpgEtec\obj\Debug\net10.0-windows10.0.19041.0\win-x64\Platforms\Windows\App.g.i.cs
+E:\RpgEtec\obj\Debug\net10.0-windows10.0.19041.0\win-x64\Platforms\Windows\App.g.cs
+E:\RpgEtec\obj\Debug\net10.0-windows10.0.19041.0\win-x64\XamlTypeInfo.g.cs
+E:\RpgEtec\obj\Debug\net10.0-windows10.0.19041.0\win-x64\Platforms\Windows\App.xaml
+E:\RpgEtec\obj\Debug\net10.0-windows10.0.19041.0\win-x64\Platforms\Windows\App.xbf
+E:\RpgEtec\obj\Debug\net10.0-windows10.0.19041.0\win-x64\XamlSaveStateFile.xml
+E:\RpgEtec\obj\Debug\net10.0-windows10.0.19041.0\win-x64\AppRpgEtec.GeneratedMSBuildEditorConfig.editorconfig
+E:\RpgEtec\obj\Debug\net10.0-windows10.0.19041.0\win-x64\AppRpgEtec.dll
+E:\RpgEtec\obj\Debug\net10.0-windows10.0.19041.0\win-x64\refint\AppRpgEtec.dll
+E:\RpgEtec\obj\Debug\net10.0-windows10.0.19041.0\win-x64\AppRpgEtec.pdb
