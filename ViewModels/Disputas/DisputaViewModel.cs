@@ -1,6 +1,6 @@
 ﻿using AppRpgEtec.Models;
 using AppRpgEtec.Services.Disputas;
-using AppRpgEtec.Services.PersonagemHabilidade;
+using AppRpgEtec.Services.PersonagemHabilidades;
 using AppRpgEtec.Services.Personagens;
 using System;
 using System.Collections.Generic;

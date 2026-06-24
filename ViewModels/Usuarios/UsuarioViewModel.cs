@@ -81,7 +81,7 @@ namespace AppRpgEtec.ViewModels.Usuarios
                 if (!string.IsNullOrEmpty(uAutenticado.Token))
                 {
                     //inicio da coleta de Geolocalização atual para atualiazação na API
-                    _isCheckingLocation = true;
+                   /* _isCheckingLocation = true;
                     _cancelTokenSource = new CancellationTokenSource();
                     GeolocationRequest request = new GeolocationRequest(GeolocationAccuracy.Medium, TimeSpan.FromSeconds(10));
 
@@ -90,10 +90,10 @@ namespace AppRpgEtec.ViewModels.Usuarios
                     Usuario uLoc = new Usuario();
                     uLoc.Id = uAutenticado.Id;
                     uLoc.Latitude = location.Latitude;
-                    uLoc.Longitude = location.Longitude;
+                    uLoc.Longitude = location.Longitude;*/
 
                     UsuarioService uServiceLoc = new UsuarioService(uAutenticado.Token);
-                    await uServiceLoc.PutAtualizarLocalizacaoAsync(uLoc);
+                   // await uServiceLoc.PutAtualizarLocalizacaoAsync(uLoc);
                     //fim da coleta de Geolocalização atual para atualiazação na API
 
                     string mensagem = $"Bem-Vindo(a) {uAutenticado.Username}.";
